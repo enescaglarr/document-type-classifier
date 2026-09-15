@@ -1,5 +1,7 @@
 # Document Type Classifier
 
+**Live demo:** https://enescaglar.com/#/demo/document-classifier — on my [portfolio](https://enescaglar.com).
+
 Classifies document images into five types for automated document routing:
 
 | Class | Contents |
